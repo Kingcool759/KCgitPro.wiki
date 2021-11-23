@@ -1,4 +1,4 @@
-#### submodule相关
+## submodule相关
 
 **初始化和更新该项目引用的其他项目代码**（需要切换到项目的根目录）：
 
@@ -8,7 +8,7 @@ git submodule update
 
 
 
-#### push相关
+## push相关
 
 **提交代码**：
 
@@ -20,7 +20,7 @@ git push origin HEAD:refs/for/分支名
 
 
 
-#### reset相关
+## reset相关
 
 **保存修改在缓存区并回归**
 
@@ -32,7 +32,7 @@ git reset --hard commit-id
 
 
 
-#### commit相关
+## commit相关
 
 **将当前的缓存区修改添加到上一次本地提交中**
 
@@ -44,7 +44,7 @@ git  remote update origin
 
 
 
-#### branch相关
+## branch相关
 
 **查看所有分支**（本地+远程）
 
@@ -74,7 +74,7 @@ git push origin :feature
 
 
 
-#### stash相关
+## stash相关
 
 **缓存修改文件到堆栈**
 
@@ -90,7 +90,7 @@ git stash clear
 
 
 
-#### clean相关
+## clean相关
 
 **清除Untracked files**
 
@@ -98,7 +98,7 @@ git clean -f -d
 
 
 
-#### rebase相关
+## rebase相关
 
 **将本地的多次提交合并为一个**，以简化提交历史
 
